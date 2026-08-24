@@ -1,100 +1,22 @@
-# 📊 Data Insight AI
+# Data Insight AI — Revision 1
 
-> 💡 AI-powered data analysis assistant that enables users to explore datasets using natural language queries.
+## Status: superseded
 
-An intelligent data analysis application that combines dashboards, KPIs and AI to help users understand data and make decisions faster.
+This repository preserves an earlier implementation of the project now maintained as [Data Insight AI](https://github.com/Sembla/Data-insight-ai).
 
-## 🎯 Objective
+Revision 1 demonstrated the initial Streamlit interface and local/LLM question flow, but it did not provide the validation, privacy boundary or automated tests expected from the current portfolio version. It is retained as a transparent record of the project's evolution and is no longer presented as an active project.
 
-Demonstrate a practical AI application for data exploration, combining business metrics, visualization and natural language interaction.
+The maintained repository now includes:
 
-## 🧠 About the Project
+- A separated and testable analytics core.
+- Schema and value validation with explicit errors.
+- Deterministic local answers that work without an API key.
+- An optional LLM adapter that receives aggregate metrics instead of raw transaction rows.
+- Automated tests for KPI calculations, filters and privacy boundaries.
+- A GitHub Actions workflow and complete execution instructions.
 
-The system loads a sales dataset, calculates KPIs and allows users to ask questions such as:
+Continue to the maintained project:
 
-* Which category generates the highest revenue?
-* Which region performs best?
-* What is the average ticket value?
-* What is the total revenue?
+**[Data Insight AI](https://github.com/Sembla/Data-insight-ai)**
 
-The application supports two modes:
-
-* **Local Mode**: rule-based responses
-* **OpenAI Mode**: LLM-generated responses based on filtered data
-
-## ⚙️ Tech Stack
-
-* Python
-* Streamlit
-* Pandas
-* python-dotenv
-* OpenAI API
-
-## 📂 Project Structure
-
-```bash
-data-insight-ai/
-├── app.py
-├── insights.py
-├── requirements.txt
-├── .env.example
-├── README.md
-└── data/
-    └── vendas.csv
-```
-
-## ▶️ Running the Project
-
-### 1. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 2. Configure environment variables
-
-Create a `.env` file based on `.env.example`.
-
-### 3. Run the application
-
-```bash
-streamlit run app.py
-```
-
-## 🔐 Environment Variables
-
-```env
-OPENAI_API_KEY=your_api_key_here
-OPENAI_MODEL=gpt-4o-mini
-```
-
-## 💼 Use Cases
-
-* Business Intelligence with AI
-* Natural Language Data Exploration
-* Explainable Dashboards
-* Decision Support
-* AI assistants for business teams
-
-## 📊 Example Questions
-
-* Which category sells the most?
-* Which region has the highest revenue?
-* What is the average ticket?
-* What is the total revenue?
-
-## 🚀 Future Improvements
-
-* Integration with vector databases (FAISS / Pinecone)
-* Semantic embeddings for better query understanding
-* Cloud deployment (AWS / Azure / GCP)
-* Real-time data integration
-* Forecasting and advanced analytics
-
-## 👨‍💻 Author
-
-**Henrique Sembla**  
-🔗 GitHub: https://github.com/Sembla  
-📍 São Paulo – Brazil  
-
-AI and data enthusiast focused on building real-world intelligent solutions.
+> Both repositories use synthetic data. Neither should be treated as a production analytics or financial decision system.
