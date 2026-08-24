@@ -2,11 +2,9 @@
 
 ## Status: superseded
 
-This repository preserves an earlier implementation of the project now maintained as [Data Insight AI](https://github.com/Sembla/Data-insight-ai).
+This repository preserves the first Streamlit implementation of the project now maintained as [Data Insight AI](https://github.com/Sembla/Data-insight-ai). It is kept as a learning record and is no longer maintained or included in the featured portfolio.
 
-Revision 1 demonstrated the initial Streamlit interface and local/LLM question flow, but it did not provide the validation, privacy boundary or automated tests expected from the current portfolio version. It is retained as a transparent record of the project's evolution and is no longer presented as an active project.
-
-The maintained repository now includes:
+The maintained repository adds:
 
 - A separated and testable analytics core.
 - Schema and value validation with explicit errors.
